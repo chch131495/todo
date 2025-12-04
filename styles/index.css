@@ -1,0 +1,30 @@
+body {border:1px solid #5786ff; border-radius:10px; width:440px; height:785px; margin:20px auto; position:relative;}
+header {
+    display:flex; flex-flow:row nowrap; justify-content:space-between; align-items:center; 
+    width:100%; height:56px; padding:0 20px; margin-bottom:30px;
+}
+header button {width:20px; height:20px;}
+header .next {}
+header h1 {font-size:1.5rem; font-weight:800; color:#5786ff;}
+header .search {}
+/* ------------------------헤더 */
+main {padding:0 20px;}
+main #todo {}
+main #todo .day {display:flex; flex-flow:row nowrap; justify-content:center; align-items:center; margin-bottom:20px;}
+main #todo .day p {font-size:1.125rem; font-weight:600; color:#aaa;}
+main #todo .day .active {margin-right:10px; color:#000;}
+/* -------------------------1행 */
+main #todo .list {height:256px; padding-top:48px;}
+main #todo .list .lists {display:flex; flex-flow:row wrap; justify-content:space-between; align-items:center; border-bottom:1px solid #ddd; padding-bottom:8px; margin-bottom:15px; height:40px;}
+main #todo .list .lists p {}
+main #todo .list .lists #checkbox {width:20px; height:20px; border-radius:5px; border:1px solid #ddd; accent-color:#5786ff;}
+main #todo .list .txt_main {display:flex; flex-direction:row; width:50%;}
+main #todo .list .txt_main p {margin-right:10px;}
+/* -------------------------2행 */
+main #todo .new {height:318px; border:1px solid #aaa; border-radius:10px; position:relative; display:none;}
+main #todo .new .txt {}
+main #todo .new input {text-align:center; color:#000; width:100%; height:100%; border:none; outline:none; box-sizing:border-box; border-radius:10px;}
+main #todo .new .enter_btn {position:absolute; bottom:36px; right:21px;}
+/* ------------------------3행 */
+main #todo .plus {position:absolute; bottom:62px; right:10px;}
+main #todo .plus  .plus_btn {}

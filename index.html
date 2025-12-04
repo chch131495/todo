@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scipt/index.js" defer></script>
+</head>
+<body>
+    <header>
+        <button type="button" class="next"><img src="./images/icon_next.png" alt=""></button>
+        <h1>TO DO</h1>
+        <button type="button" class="search"><img src="./images/icon_search.png" alt=""></button>
+    </header>
+    <main>
+        <div id="todo">
+            <div class="day">
+                <p class="active">All (3)</p>
+                <p>Today(0)</p>
+            </div>
+            <div class="list">
+                <div class="lists">
+                    <div class="txt_main">
+                        <p>12.04</p>
+                        <p>운동 한시간 하기</p>
+                    </div>
+                    <input type="checkbox" name="check">
+                </div>
+                <div class="lists">
+                    <div class="txt_main">
+                        <p>12.04</p>
+                        <p>영어 공부 한시간 하기</p>
+                    </div>
+                    <input type="checkbox" name="check">
+                </div>
+                <div class="lists">
+                    <div class="txt_main">
+                        <p>12.04</p>
+                        <p>집안 청소 하기</p>
+                    </div>
+                    <input type="checkbox" name="check">
+                </div>
+            </div>
+            <div class="new">
+                <input type="text" name="txt" id="txt" placeholder="add a new task">
+                <button type="button" class="enter_btn"><img src="./images/icon_enter.png" alt=""></button>
+            </div>
+            <div class="plus">
+                <button type="button" class="plus_btn"><img src="./images/icon_plus.png" alt=""></button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
